@@ -1,0 +1,43 @@
+.hero-section {
+  min-height: 100vh;
+  background: 
+    linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+    url("/hero-bg.png") center/cover no-repeat;
+
+  position: relative;
+}
+
+.hero-content {
+  max-width: 1200px;
+  margin: auto;
+  padding: 140px 20px 0;
+  color: white;
+}
+
+.hero-tag {
+  border-left: 3px solid #f59e0b;
+  padding-left: 10px;
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+
+.hero-content h1 {
+  font-size: 48px;
+  font-weight: 800;
+  line-height: 1.2;
+  margin: 20px 0;
+}
+
+.hero-content p {
+  max-width: 520px;
+  color: #e5e7eb;
+  margin-bottom: 28px;
+}
+
+.hero-btn {
+  background-color: #f59e0b;
+  padding: 12px 28px;
+  border-radius: 6px;
+  font-weight: 600;
+  color: white;
+}

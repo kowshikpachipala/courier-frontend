@@ -1,0 +1,122 @@
+/* TOP BAR */
+.topbar {
+  background-color: #f59e0b;
+  color: white;
+  padding: 10px 0;
+}
+
+.topbar-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand-name {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.contact-items {
+  display: flex;
+  gap: 20px;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+}
+
+/* GLASS NAVBAR */
+.glass-navbar {
+  max-width: 1200px;
+  margin: 20px auto 0;
+  padding: 14px 24px;
+  border-radius: 14px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.nav-links {
+  display: flex;
+  gap: 24px;
+  color: white;
+  font-weight: 500;
+}
+
+.nav-links li {
+  cursor: pointer;
+}
+
+.auth-buttons {
+  display: flex;
+  gap: 12px;
+}
+
+.login-btn {
+  padding: 6px 16px;
+  color: white;
+  border: 1px solid white;
+  border-radius: 6px;
+}
+
+.signup-btn {
+  padding: 6px 16px;
+  background-color: #f59e0b;
+  color: white;
+  border-radius: 6px;
+}
+
+.contact-item {
+  transition: opacity 0.2s ease;
+}
+
+.contact-item:hover {
+  opacity: 0.85;
+}
+
+/* NAV LINKS HOVER EFFECT */
+.nav-links li {
+  position: relative;
+  cursor: pointer;
+  padding: 6px 0;
+  transition: color 0.3s ease;
+}
+
+/* Text color on hover */
+.nav-links li:hover {
+  color: #f59e0b; /* Orange */
+}
+
+/* Animated underline */
+.nav-links li::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0;
+  height: 2px;
+  background-color: #f59e0b;
+  transition: width 0.3s ease;
+}
+
+/* Underline animation */
+.nav-links li:hover::after {
+  width: 100%;
+}
+
+/* Optional soft glow */
+.nav-links li:hover {
+  text-shadow: 0 0 8px rgba(245, 158, 11, 0.6);
+}
+
